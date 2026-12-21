@@ -1,5 +1,21 @@
 # Changelog
 
+## Working copy of 1.1.1
+
+The source package separates the desktop wizard from the calculation engine.
+The command line and Python interface can reproduce complete, verified format 4
+projects without loading Qt. The original source launcher remains available.
+Input handling, map exports and chart code now share common functions.
+
+The test suite covers the desktop, command line, numerical routines, saved
+projects and reports. The guides in `docs` explain file formats, settings,
+calculations and known limitations.
+
+An optional tool in the source directory prepares local copies of selected
+exports with file credits and the paper citation. It keeps CSV bytes intact,
+removes source folders from selected workbook copies and excludes project
+JSON files. The wizard and normal exports are unchanged.
+
 ## v1.1.1
 
 Post-publication update of Elementti.

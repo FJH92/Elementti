@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elementti"
+version = "1.1.1"
+description = "Process and visualise SEM–EDS elemental maps."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Farzad Jafarihonar"}]
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy>=2.2.6,<3",
+    "matplotlib>=3.10.8,<4",
+    "openpyxl>=3.1.5,<4",
+    "pillow>=12.2,<14",
+]
+
+[project.optional-dependencies]
+desktop = ["PySide6>=6.11,<7"]
+build = ["PyInstaller>=6.21,<7"]
+
+[project.scripts]
+elementti = "elementti.cli:main"
+
+[project.urls]
+Repository = "https://github.com/FJH92/Elementti"
+Paper = "https://doi.org/10.1016/j.softx.2026.102826"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["elementti", "elementti.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+elementti = ["assets/logo.png", "assets/elementti.ico"]

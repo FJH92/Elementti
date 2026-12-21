@@ -38,7 +38,9 @@ Thumbs.db
 
 # App runtime outputs
 output/
-*.json
+*.elementti.json
+*.egg-info/
+.ruff_cache/
 methods_Elementti.txt
 
 # Elementti outputs and builds

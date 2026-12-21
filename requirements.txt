@@ -1,5 +1,2 @@
-numpy
-matplotlib
-PySide6
-openpyxl
-pyinstaller
+# Install the desktop application and its Windows build dependency from this checkout.
+.[desktop,build]
